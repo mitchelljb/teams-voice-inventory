@@ -1,0 +1,5 @@
+# Exports bevatten tenantgegevens (UPN's, telefoonnummers): nooit committen
+TeamsVoiceExport_*/
+TeamsVoiceOverzicht_*.xlsx
+*.xlsx
+*.csv
